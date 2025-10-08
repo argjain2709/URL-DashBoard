@@ -1,0 +1,106 @@
+/* Google Font */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f3f4f7, #e3e8ec);
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+  }
+  
+  header {
+    background: linear-gradient(90deg, #005bea, #00c6fb);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  
+  header h1 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 2rem;
+  }
+  
+  header .subtitle {
+    font-weight: 300;
+    font-size: 1rem;
+    opacity: 0.9;
+  }
+  
+  .selector {
+    text-align: center;
+    margin: 30px 0 20px;
+  }
+  
+  .selector label {
+    font-weight: 500;
+    margin-right: 10px;
+  }
+  
+  .selector select {
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background: white;
+    transition: box-shadow 0.3s;
+  }
+  
+  .selector select:hover {
+    box-shadow: 0 0 8px rgba(0, 91, 234, 0.3);
+  }
+  
+  .card-container {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .card {
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  }
+  
+  .card h3 {
+    margin: 0 0 12px;
+    font-size: 18px;
+    color: #005bea;
+  }
+  
+  .card a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: linear-gradient(90deg, #005bea, #00c6fb);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: background 0.3s;
+  }
+  
+  .card a:hover {
+    background: linear-gradient(90deg, #0041b3, #0091c2);
+  }
+  
+  footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    opacity: 0.7;
+    background: #f8f9fb;
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+  }
+  
