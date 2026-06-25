@@ -5,11 +5,12 @@ const ENVIRONMENTS = {
       "CM Panel": "http://10.206.6.63:604/Pages/Login.aspx",
       "CMS Panel": "http://10.206.6.63:605/Login.aspx?id=expired",
       "SS": "http://10.206.6.63:606/Logout.aspx",
-      "Web API": "http://10.206.6.63:607/swagger/index.html",
+      "Web API": "http://10.206.6.63:999/swagger/index.html",
       "ACS Web API": "http://10.206.6.63:610/api/swagger/index.html",
       "Middleware": "http://localhost:83/api/swagger/index.html",
       "Coreauthenticator": "http://localhost:82/CoreCardServices/CoreCardServices.svc/TokenManagement/swagger/index.html",
-      "Genrics": "http://10.206.6.63:112/argjGenericService.aspx"
+      "Genrics": "http://10.206.6.63:112/argjGenericService.aspx",
+      "Key tool": "http://10.206.6.63:998/"
     },
     "HARSH": {
       "CI": "http://hkushwaha/appScale4495.aspx",
@@ -27,16 +28,18 @@ const ENVIRONMENTS = {
       "Web API": "http://10.206.6.146:132/swagger/index.html#"
     },
     "IDC TEST": {
-      "Card Search": "https://10.143.20.32/Pages/CardMgmtCardSearch_Result.aspx",
+      "CI": "https://cctppglobalAPP.corecardindia.com",
+      "CM": "https://10.143.20.32/Pages/CardMgmtCardSearch_Result.aspx",
       "Self Service": "https://cctppglobalAAESelfService.corecardindia.com",
-      "Admin": "https://cctppglobalAdmin.corecardindia.com",
+      "CMS": "https://10.143.20.35/CMS/home.aspx",
       "Support": "https://cctppglobalSupportServices.corecardindia.com",
       "API": "https://cctppglobalAPICoreCardServices.corecardindia.com",
       "Web API": "https://cctppglobalcorewebapi.corecardindia.com/swagger/index.html"
     },
     "IDC STAGE": {
-      "Support": "https://STGppglobalSupportServices.corecardindia.com",
-      "Admin": "https://STGppglobalAdmin.corecardindia.com",
+     "CI": "https://stgcoreissue.corecardindia.com", 
+      "CM": "https://STGppglobalAdmin.corecardindia.com",
+      "CMS": "https://STGppglobalSupportServices.corecardindia.com",
       "API": "https://STGppglobalAPICoreCardServices.corecardindia.com",
       "Self Service": "https://STGppglobalAAESelfService.corecardindia.com/Login.aspx",
       "Web API": "https://stgppglobalcorewebapi.corecardindia.com/swagger/index.html"
