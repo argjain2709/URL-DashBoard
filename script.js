@@ -3,7 +3,7 @@ const ENVIRONMENTS = {
     "ARG": {
       "CI Panel": "http://10.206.6.63:112/appScale4495.aspx",
       "CM Panel": "http://10.206.6.63:604/Pages/Login.aspx",
-      "CMS Panel": "http://10.206.6.63:605/Login.aspx?id=expired",
+      "CMS Panel": "http://10.206.6.63:605/Login.aspx",
       "SS": "http://10.206.6.63:606/Logout.aspx",
       "Web API": "http://10.206.6.63:999/swagger/index.html",
       "ACS Web API": "http://10.206.6.63:610/api/swagger/index.html",
